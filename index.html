@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Traffic Management System</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            background-color: #f0f0f0;
+        }
+
+        h1 {
+            margin-top: 20px;
+        }
+
+        .road {
+            width: 100px;
+            height: 100px;
+            display: inline-block;
+            margin: 20px;
+        }
+
+        .signal {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin: auto;
+        }
+
+        .red { background-color: red; }
+        .green { background-color: green; }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>AI Traffic Management System</h1>
+
+<h3>Normal Traffic</h3>
+
+<div class="road">
+    <p>Road 1</p>
+    <div id="r1" class="signal red"></div>
+</div>
+
+<div class="road">
+    <p>Road 2</p>
+    <div id="r2" class="signal green"></div>
+</div>
+
+<div class="road">
+    <p>Road 3</p>
+    <div id="r3" class="signal red"></div>
+</div>
+
+<div class="road">
+    <p>Road 4</p>
+    <div id="r4" class="signal red"></div>
+</div>
+
+<br>
+
+<button onclick="emergency()">🚑 Emergency Vehicle Detected</button>
+
+<script>
+function emergency() {
+    document.getElementById("r1").className = "signal green";
+    document.getElementById("r2").className = "signal red";
+    document.getElementById("r3").className = "signal red";
+    document.getElementById("r4").className = "signal red";
+}
+</script>
+
+</body>
+</html>
